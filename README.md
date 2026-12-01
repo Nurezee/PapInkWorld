@@ -1,7 +1,7 @@
 # Hello guys 👋
 ## Welcome to PapInkWorld official website.
 
-### Please before navigating on it, please read the "Terms of Use" available (`https://nurezee.github.io/PapInkWorld/html/termsofuse-privacypolicy.html`).
+### Before navigating on it, please read the "Terms of Use" (`https://nurezee.github.io/PapInkWorld/html/termsofuse-privacypolicy.html`).
 
 ## What is this website made for ? 
 
