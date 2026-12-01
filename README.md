@@ -7,4 +7,4 @@
 
 ### PapInkWorld will be a brand new indie game developed by Nurezee Studios.
 ### You can find more informations on the website "Info" page.
-![Splash screen preview](./SplashScreen.png)
+![Splash screen preview](./NewSplashScreen.png)
