@@ -1,4 +1,4 @@
-# Hello guys
+# Hello guys 👋
 ## Welcome to PapInkWorld official website.
 
 ### Please before navigating on it, please read the "Terms of Use" available (`https://nurezee.github.io/PapInkWorld/html/termsofuse-privacypolicy.html`).
